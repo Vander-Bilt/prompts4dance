@@ -2,7 +2,7 @@
 <tr>
 <td width="50%">
  
-https://github.com/user-attachments/assets/897611c4-4ca3-426f-91ba-fcda301e9cfe
+https://media.prompts.us.ci/results/61df2234-a02b-4faa-906c-fa7fb438bb1e.mp4
  
 <p align="center">视频 1</p>
 </td>
